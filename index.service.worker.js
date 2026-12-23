@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798048363|7205453';
+const CACHE_VERSION = '1798051565|8950148';
 /** @type {string} */
 const CACHE_PREFIX = 'Попелище (робоча-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
